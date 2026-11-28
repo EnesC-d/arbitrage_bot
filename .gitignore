@@ -1,0 +1,17 @@
+.env
+
+
+MEXC-BOT\ V1.6/depend/
+MEXC-BOT-BB/depend/
+MEXC-BOT-ETH/depend/
+Reciever/depend/
+
+Reciever/notes.txt
+
+MEXC-BOT\ V1.6/history/
+MEXC-BOT-BB/history/
+MEXC-BOT-ETH/history/
+
+__pycache__/
+*.pyc
+
